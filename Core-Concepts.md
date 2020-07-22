@@ -4,9 +4,9 @@ At its heart, Pawnmorpher is all about mutations, and each mutation has either c
 
 There are three types of mutation 'severity'.
 
-* **Partial **- Only one mutation from a certain morph will be applied.
-* **Chain **- A full suite of mutations will gradually be applied in increasing severity over a number of days.
-* **Buildup **- A buildup of mechanites in a person's system, which gradually adds more mutations as the severity increases. Decreases over time, unlike a chain. Mutations are random at first until the mechanites 'decide' on a morph. Once buildup reaches 100%, the pawn becomes an animal of that morph.
+* **Partial:** Only one mutation from a certain morph will be applied.
+* **Chain:** A full suite of mutations will gradually be applied in increasing severity over a number of days.
+* **Buildup:** A buildup of mechanites in a person's system, which gradually adds more mutations as the severity increases. Decreases over time, unlike a chain. Mutations are random at first until the mechanites 'decide' on a morph. Once buildup reaches 100%, the pawn becomes an animal of that morph.
 
 Mutations are gained by exposure to mutagenic mechanites. These have a number of sources, ranging from aerosols, injections, animal products and solid matter.
 
