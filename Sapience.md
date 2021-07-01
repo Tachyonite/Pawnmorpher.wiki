@@ -4,7 +4,7 @@ A former human sapience should be kept above 0%, or they may become permanently 
 
 ## Sapience levels
 
-The lower their sapience is, the better the pawns become at interacting with animals. However, their animal instincts prevent them from being good scientists. Moreover, some activities may become impossible as their sapience decreases. Normal pawns and body purists react badly to animal instincts, while pawns with mutation affinity trait or animal affinity status are happy to lose their humanity.
+The lower their sapience is, the better the pawns become at interacting with animals. However, their animal instincts prevent them from being good scientists. Moreover, some activities may become impossible as their sapience decreases. Normal pawns and body purists react badly to animal instincts, while pawns with mutation affinity trait or primal wish status are happy to lose their humanity.
 
 ### Sapient (75%-100%)
 
