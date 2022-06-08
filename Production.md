@@ -27,6 +27,6 @@ With booster mutapills, the production of a morph can be improved. However, incr
 The production increase depends on the number of pills ingested:
 * 1 pill: _productive_ status. Production is around twice higher.
 * 2 pills: _very productive_ status. Production is around 4 times higher. -20% Sapience limit.
-* 3 pills: _productive bliss_ status. Production is around 6 times higher. -70% Sapience limit. While they get a very high mood bonus, they also have a huge chance to enter a catatonic state.
+* 3 pills: _productive bliss_ status. Production is around 6 times higher. -70% Sapience limit. While they get a very high mood bonus, they will constantly go into a catatonic state.
 
 Dry mutapills can be used to remove the production status.
