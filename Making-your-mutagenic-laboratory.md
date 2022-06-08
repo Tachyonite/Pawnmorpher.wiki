@@ -14,15 +14,15 @@ Injector Lab is used only for one specific task: making injectors. Injectors fun
 
 ## Mutanite centrifuge
 
-If you lack mutanite and don’t want to step outside of your base or wait for Randy to be nice with you, the centrifuge is your best friend! The centrifuge is an expansive and slow way to get mutanite, but it is constant as long as you provide it slurry (which may be stored in tanks nearby, as long as they are connected with pipes). If you are impatient, you can switch it to high yield mode, but in this mode it emits mutagenic mechanites nearby, which may transform your scientists.
+If you lack mutanite and don’t want to step outside of your base or wait for Randy to be nice with you, the centrifuge is your best friend! The centrifuge is an expensive and slow way to get mutanite, but it is constant as long as you provide it slurry (which may be stored in tanks nearby, as long as they are connected with pipes). If you are impatient, you can switch it to high yield mode, but in this mode it emits mutagenic mechanites nearby, which may transform your scientists or any passers-by.
 
 ## Mutagenic chamber
 
-The ultimate device to transform pawns. While it is expensive to build, you have a great control on the transformation of your pawns, letting you choose the animal you want, or even the specific parts you want, as long as they are stored in Genebank. It can also be used to merge two pawns into a Chaomeld. If you have no genomes in Genebank, you can still transform pawns into Chaomorphs. It requires slurry to work (you may want to build some tanks and some pipes to connect them).
+The ultimate device to transform pawns. While it is expensive to build, you have a great control on the transformation of your pawns, letting you choose the animal you want, or even the specific parts you want, as long as they are stored in a Genebank. It can also be used to merge two pawns into a Chaomeld. If you have no genomes in Genebanks, you can still transform pawns into Chaomorphs. It requires slurry to work (you may want to build some tanks and some pipes to connect them).
 
 ## Genebank
 
-Genebank is a genome database containing all the animals you have tagged with a tagging rifle, parts tracked with experimental injectors or a sequencer, and genomes bought from a morph trader. Stocking multiple genomes requires a lot of space, and you may want to build more and more units as your evil laboratory grows.
+The Genebank is a genome database containing all the animals you have tagged with a tagging rifle, parts tracked with experimental injectors or a sequencer, and genomes bought from a morph trader. Stocking multiple genomes requires a lot of space, and you may want to build more and more units as your evil laboratory grows.
 
 ## Mutation Sequencer
 
